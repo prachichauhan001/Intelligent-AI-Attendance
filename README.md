@@ -1,1 +1,1 @@
-# Intelligent-AI-Attendance
+# ai-attendance-project-app
